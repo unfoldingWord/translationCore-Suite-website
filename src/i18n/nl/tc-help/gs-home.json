@@ -26,7 +26,8 @@
   "8649cf81da70": "Met <span class=\"ui\">App language</span> wijzig je de taal van de menu's en knoppen. Zie <a href=\"st-app-language\">De taal van de app wijzigen</a>.",
   "ab23ad466187": "<span class=\"ui\">Report a problem</span> opent een formulier waarmee je een bericht stuurt naar de helpdesk van unfoldingWord.",
   "e206d9b907e9": "<span class=\"ui\">About translationCore</span> toont de versie, de regel over auteursrecht en handelsmerk, de licentie en de licenties van derden.",
+  "4b61ac9e7e39": "<span class=\"ui\">Check for a new version of translationCore</span> vraagt GitHub of er een nieuwere versie klaarstaat, en installeert die als je dat wilt. Het heeft internet nodig en vraagt eerst toestemming zolang internet uit staat. Op macOS doet <span class=\"ui\">Check for Updates…</span> in het appmenu hetzelfde. Zie <a href=\"wn-4.1.2\">Nieuw in 4.1.2</a>.",
   "423ff61ce3e7": "Het scherm Home met een balk Resume en een projectkaart van een Bijbelproject. De labels wijzen naar het logo van translationCore, Resume, + Add a project, het accountmenu van Door43 (Sign in, internet, Help and guides, App language, Report a problem, About), een boektegel, Add a book, Share on Door43, Save or receive work by USB en Settings.",
   "014897cdfa2c": "Het dialoogvenster Add a project met vijf genummerde keuzes: 1 New Bible, 2 New Open Bible Stories, 3 Import a project, 4 Open a project from Door43, 5 Receive work from a file.",
-  "929feb059bd2": "Het geopende accountmenu: Sign in to Door43, Use the internet, Help and guides, App language, Report a problem en About translationCore."
+  "15a882ed164e": "Het geopende accountmenu: Sign in to Door43, Use the internet, Help and guides, App language, Report a problem, About translationCore en Check for a new version of translationCore."
 }

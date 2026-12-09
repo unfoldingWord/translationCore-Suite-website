@@ -26,7 +26,8 @@
   "8649cf81da70": "<span class=\"ui\">App language</span> মেনু ও বোতামগুলোর ভাষা বদলায়। দেখুন <a href=\"st-app-language\">অ্যাপের ভাষা বদলান</a>।",
   "ab23ad466187": "<span class=\"ui\">Report a problem</span> একটি ফর্ম খোলে, যা unfoldingWord হেল্প ডেস্কে বার্তা পাঠায়।",
   "e206d9b907e9": "<span class=\"ui\">About translationCore</span> সংস্করণ, কপিরাইট ও ট্রেডমার্কের লাইন, লাইসেন্স এবং তৃতীয় পক্ষের লাইসেন্সগুলো দেখায়।",
+  "4b61ac9e7e39": "<span class=\"ui\">Check for a new version of translationCore</span> GitHub-কে জিজ্ঞাসা করে নতুন সংস্করণ প্রস্তুত আছে কি না, এবং আপনি চাইলে তা ইনস্টল করে। এর জন্য ইন্টারনেট লাগে, আর ইন্টারনেট বন্ধ থাকলে আগে জিজ্ঞাসা করে। macOS-এ অ্যাপ মেনুর <span class=\"ui\">Check for Updates…</span> একই কাজ করে। দেখুন <a href=\"wn-4.1.2\">4.1.2-এ নতুন কী</a>।",
   "423ff61ce3e7": "একটি Resume ব্যানার ও একটি বাইবেল প্রকল্প-কার্ডসহ হোম স্ক্রিন। লেবেলগুলো দেখায়: translationCore লোগো, Resume, + Add a project, Door43 অ্যাকাউন্ট মেনু (Sign in, internet, Help and guides, App language, Report a problem, About), একটি পুস্তকের টাইল, Add a book, Share on Door43, Save or receive work by USB এবং Settings।",
   "014897cdfa2c": "পাঁচটি নম্বরযুক্ত বিকল্পসহ Add a project ডায়ালগ: 1 New Bible, 2 New Open Bible Stories, 3 Import a project, 4 Open a project from Door43, 5 Receive work from a file।",
-  "929feb059bd2": "খোলা অবস্থায় অ্যাকাউন্ট মেনু: Sign in to Door43, Use the internet, Help and guides, App language, Report a problem এবং About translationCore।"
+  "15a882ed164e": "খোলা অবস্থায় অ্যাকাউন্ট মেনু: Sign in to Door43, Use the internet, Help and guides, App language, Report a problem, About translationCore এবং Check for a new version of translationCore।"
 }

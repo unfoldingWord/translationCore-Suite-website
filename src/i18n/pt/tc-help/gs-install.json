@@ -10,6 +10,7 @@
   "3a9b3349e4fd": "O tC4 abre no Início com o título <span class=\"ui\">Seus projetos</span>.",
   "2e96ed61ac72": "Clique em <span class=\"ui\">+ Adicionar um projeto</span> para começar seu primeiro projeto. Veja <a href=\"gs-home\">A tela Início</a>.",
   "e19852bfe40f": "Os avisos do passo 2 aparecem porque os instaladores ainda não são assinados. Eles só aparecem na primeira vez.",
+  "8fa7b4da8c5d": "A partir da 4.1.2, o translationCore pode obter uma versão mais nova para você: no menu da conta, escolha <span class=\"ui\">Verificar se há uma nova versão do translationCore</span>.",
   "7f04a0585c74": "<strong>Instalar uma versão mais nova:</strong> instale-a por cima da que você tem; não é preciso remover a antiga antes. Seus projetos e configurações continuam onde estão.",
   "3ef92003c512": "No macOS, se o translationCore 4 já estiver no Mac, o instalador lista as cópias que encontrou e pergunta <em>Replace it with this version? Your projects and settings stay where they are.</em> (Substituí-lo por esta versão? Seus projetos e configurações continuam onde estão.) Clique em <strong>Replace</strong>. <strong>Cancel</strong> (ou nenhuma resposta durante 5 minutos) não instala nada, e então o instalador diz que a instalação falhou. Se uma cópia mais antiga não puder ser removida, o instalador diz o nome dela para que você a mova para o Lixo. O beta 4.0 do tC4 (<em>translationCore4</em>) é outro aplicativo e continua instalado.",
   "529ba5088d1e": "No Windows, o instalador instala por cima da versão mais antiga, na mesma pasta, e antes remove os arquivos de programa dessa versão.",
@@ -20,7 +21,7 @@
   "b8e3dc731fe9": "<strong>\"translationCore4 could not start … Bundled archive checksum mismatch\":</strong> o download está danificado. Clique em OK, baixe de novo e inicie a nova cópia.",
   "faadeae3aad9": "<strong>Você fechou o tC4 enquanto ele estava preparando:</strong> inicie-o de novo. Ele continua e faz a limpeza.",
   "bd1b4e2eb7d4": "<strong>O Linux mostra uma linha sobre \"--no-sandbox\":</strong> isso é normal para o zip.",
-  "a32130b650a8": "O tC4 ainda é uma versão de pré-lançamento. Guarde uma cópia do trabalho importante em outro lugar.",
+  "534dd26a3af9": "Guarde uma cópia do trabalho importante em outro lugar.",
   "5a9c75cfdf9a": "A pequena janela Preparando translationCore4 na primeira inicialização: Preparando recursos para uso offline. Preparando recursos: 2 de 16.",
   "c30d8ba223b7": "O Início na primeira vez que o tC4 é iniciado: o título Seus projetos, o botão + Adicionar um projeto e a mensagem Nenhum projeto ainda. Selecione + Adicionar um projeto para começar."
 }

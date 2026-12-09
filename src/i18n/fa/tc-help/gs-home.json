@@ -26,7 +26,8 @@
   "8649cf81da70": "<span class=\"ui\">App language</span> زبان منوها و دکمه‌ها را تغییر می‌دهد. <a href=\"st-app-language\">تغییر زبان برنامه</a> را ببینید.",
   "ab23ad466187": "<span class=\"ui\">Report a problem</span> فرمی باز می‌کند که پیامی برای میز پشتیبانی unfoldingWord می‌فرستد.",
   "e206d9b907e9": "<span class=\"ui\">About translationCore</span> نسخه، سطر حق نشر و علامت تجاری، مجوز و مجوزهای اشخاص ثالث را نشان می‌دهد.",
+  "4b61ac9e7e39": "<span class=\"ui\">Check for a new version of translationCore</span> از GitHub می‌پرسد آیا نسخهٔ جدیدتری آماده است، و اگر بخواهید آن را نصب می‌کند. به اینترنت نیاز دارد، و وقتی اینترنت خاموش است ابتدا می‌پرسد. در macOS، <span class=\"ui\">Check for Updates…</span> در منوی برنامه همین کار را می‌کند. ببینید <a href=\"wn-4.1.2\">تازه‌های 4.1.2</a>.",
   "423ff61ce3e7": "صفحهٔ اصلی با نوار Resume و کارت یک پروژهٔ کتاب‌مقدس. برچسب‌ها این بخش‌ها را نشان می‌دهند: نشان translationCore، Resume، + Add a project، منوی حساب Door43 (Sign in، اینترنت، Help and guides، App language، Report a problem، About)، کاشی یک کتاب، Add a book، Share on Door43، Save or receive work by USB و Settings.",
   "014897cdfa2c": "پنجرهٔ Add a project با پنج گزینهٔ شماره‌دار: 1 New Bible، 2 New Open Bible Stories، 3 Import a project، 4 Open a project from Door43، 5 Receive work from a file.",
-  "929feb059bd2": "منوی حساب کاربری، باز: Sign in to Door43، Use the internet، Help and guides، App language، Report a problem و About translationCore."
+  "15a882ed164e": "منوی حساب کاربری، باز: Sign in to Door43، Use the internet، Help and guides، App language، Report a problem، About translationCore و Check for a new version of translationCore."
 }

@@ -10,6 +10,7 @@
   "3a9b3349e4fd": "tC4 opent op Home met de kop <span class=\"ui\">Your projects</span>.",
   "2e96ed61ac72": "Klik op <span class=\"ui\">+ Add a project</span> om je eerste project te beginnen. Zie <a href=\"gs-home\">Het scherm Home</a>.",
   "e19852bfe40f": "De waarschuwingen in stap 2 verschijnen omdat de installatieprogramma's nog niet ondertekend zijn. Ze verschijnen alleen de eerste keer.",
+  "8fa7b4da8c5d": "Vanaf 4.1.2 kan translationCore een nieuwere versie voor je ophalen: kies in het accountmenu <span class=\"ui\">Check for a new version of translationCore</span>.",
   "7f04a0585c74": "<strong>Een nieuwere versie installeren:</strong> installeer die over de versie die je hebt; je hoeft de oude niet eerst te verwijderen. Je projecten en instellingen blijven waar ze zijn.",
   "3ef92003c512": "Staat translationCore 4 al op de Mac, dan toont het installatieprogramma op macOS de gevonden kopieën en vraagt het <em>Replace it with this version? Your projects and settings stay where they are.</em> Klik op <strong>Replace</strong>. Met <strong>Cancel</strong> (of als je 5 minuten niet antwoordt) wordt er niets geïnstalleerd, en meldt het installatieprogramma daarna dat de installatie is mislukt. Kan een oudere kopie niet worden verwijderd, dan noemt het installatieprogramma die, zodat je hem naar de prullenmand kunt verplaatsen. De bèta van tC4 4.0 (<em>translationCore4</em>) is een andere app en blijft staan.",
   "529ba5088d1e": "Op Windows installeert Setup over de oudere versie in dezelfde map, en verwijdert het eerst de programmabestanden van de oudere versie.",
@@ -20,7 +21,7 @@
   "b8e3dc731fe9": "<strong>\"translationCore4 could not start … Bundled archive checksum mismatch\":</strong> de download is beschadigd. Klik op OK, download het opnieuw en start de nieuwe kopie.",
   "faadeae3aad9": "<strong>Je hebt tC4 gesloten terwijl het aan het voorbereiden was:</strong> start het opnieuw. Het gaat verder en ruimt op.",
   "bd1b4e2eb7d4": "<strong>Linux toont een regel over \"--no-sandbox\":</strong> dat is normaal voor de zip.",
-  "a32130b650a8": "tC4 is nog een voorlopige versie. Bewaar een kopie van belangrijk werk ook ergens anders.",
+  "534dd26a3af9": "Bewaar een kopie van belangrijk werk ook ergens anders.",
   "5a9c75cfdf9a": "Het kleine venster Preparing translationCore4 bij de eerste start: Getting resources ready for offline use. Preparing resources: 2 of 16.",
   "c30d8ba223b7": "Home bij de eerste start van tC4: de kop Your projects, de knop + Add a project en de melding No projects yet. Select + Add a project to start."
 }

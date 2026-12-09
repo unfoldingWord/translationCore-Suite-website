@@ -26,7 +26,8 @@
   "8649cf81da70": "<span class=\"ui\">Idioma do aplicativo</span> muda o idioma dos menus e botões. Veja <a href=\"st-app-language\">Mudar o idioma do aplicativo</a>.",
   "ab23ad466187": "<span class=\"ui\">Relatar um problema</span> abre um formulário que envia uma mensagem ao suporte da unfoldingWord.",
   "e206d9b907e9": "<span class=\"ui\">Sobre o translationCore</span> mostra a versão, a linha de direitos autorais e marca registrada, a licença e as licenças de terceiros.",
+  "4b61ac9e7e39": "<span class=\"ui\">Verificar se há uma nova versão do translationCore</span> pergunta ao GitHub se há uma versão mais nova pronta e a instala, se você quiser. Precisa da internet e, enquanto a internet está desligada, pergunta antes. No macOS, <span class=\"ui\">Check for Updates…</span> no menu do aplicativo faz o mesmo. Veja <a href=\"wn-4.1.2\">Novidades da versão 4.1.2</a>.",
   "423ff61ce3e7": "A tela Início com uma faixa Retomar e o cartão de um projeto da Bíblia. As indicações apontam para o logotipo do translationCore, Retomar, + Adicionar um projeto, o menu da conta do Door43 (Entrar, internet, Ajuda e guias, Idioma do aplicativo, Relatar um problema, Sobre), o bloco de um livro, Adicionar um livro, Compartilhar no Door43, Salvar ou receber trabalho por USB e Configurações.",
   "014897cdfa2c": "A caixa de diálogo Adicionar um projeto com cinco opções numeradas: 1 Nova Bíblia, 2 Novo Open Bible Stories, 3 Importar um projeto, 4 Abrir um projeto do Door43, 5 Receber trabalho de um arquivo.",
-  "929feb059bd2": "O menu da conta, aberto: Entrar no Door43, Usar a internet, Ajuda e guias, Idioma do aplicativo, Relatar um problema e Sobre o translationCore."
+  "15a882ed164e": "O menu da conta, aberto: Entrar no Door43, Usar a internet, Ajuda e guias, Idioma do aplicativo, Relatar um problema, Sobre o translationCore e Verificar se há uma nova versão do translationCore."
 }

@@ -26,7 +26,8 @@
   "8649cf81da70": "<span class=\"ui\">Ngôn ngữ ứng dụng</span> đổi ngôn ngữ của trình đơn và các nút. Xem <a href=\"st-app-language\">Đổi ngôn ngữ ứng dụng</a>.",
   "ab23ad466187": "<span class=\"ui\">Báo cáo sự cố</span> mở một biểu mẫu gửi tin nhắn đến bộ phận hỗ trợ của unfoldingWord.",
   "e206d9b907e9": "<span class=\"ui\">Về translationCore</span> hiển thị phiên bản, dòng bản quyền và thương hiệu, giấy phép và các giấy phép bên thứ ba.",
+  "4b61ac9e7e39": "<span class=\"ui\">Kiểm tra phiên bản mới của translationCore</span> hỏi GitHub xem đã có phiên bản mới hơn sẵn sàng chưa, và cài đặt nếu bạn muốn. Mục này cần internet, và hỏi bạn trước khi internet đang tắt. Trên macOS, <span class=\"ui\">Check for Updates…</span> trong trình đơn ứng dụng làm điều tương tự. Xem <a href=\"wn-4.1.2\">Có gì mới trong 4.1.2</a>.",
   "423ff61ce3e7": "Màn hình Trang chủ với biểu ngữ Tiếp tục và một thẻ dự án Kinh Thánh. Các nhãn chỉ vào biểu trưng translationCore, Tiếp tục, + Thêm dự án, trình đơn tài khoản Door43 (Đăng nhập, internet, Trợ giúp và hướng dẫn, Ngôn ngữ ứng dụng, Báo cáo sự cố, Về translationCore), một ô sách, Thêm sách, Chia sẻ trên Door43, Lưu hoặc nhận công việc qua USB, và Cài đặt.",
   "014897cdfa2c": "Hộp thoại Thêm dự án với năm lựa chọn được đánh số: 1 Kinh Thánh mới, 2 Open Bible Stories mới, 3 Nhập một dự án, 4 Mở một dự án từ Door43, 5 Nhận công việc từ tập tin.",
-  "929feb059bd2": "Trình đơn tài khoản đang mở: Đăng nhập vào Door43, Sử dụng internet, Trợ giúp và hướng dẫn, Ngôn ngữ ứng dụng, Báo cáo sự cố và Về translationCore."
+  "15a882ed164e": "Trình đơn tài khoản đang mở: Đăng nhập vào Door43, Sử dụng internet, Trợ giúp và hướng dẫn, Ngôn ngữ ứng dụng, Báo cáo sự cố, Về translationCore và Kiểm tra phiên bản mới của translationCore."
 }

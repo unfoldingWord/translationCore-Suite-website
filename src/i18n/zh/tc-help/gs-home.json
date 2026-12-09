@@ -26,7 +26,8 @@
   "8649cf81da70": "<span class=\"ui\">App language</span> 用于更改菜单和按钮的语言。请参阅<a href=\"st-app-language\">更改应用语言</a>。",
   "ab23ad466187": "<span class=\"ui\">Report a problem</span> 会打开一个表单，向 unfoldingWord 帮助台发送消息。",
   "e206d9b907e9": "<span class=\"ui\">About translationCore</span> 显示版本、版权和商标声明、许可证以及第三方许可证。",
+  "4b61ac9e7e39": "<span class=\"ui\">Check for a new version of translationCore</span> 会询问 GitHub 是否有更新的版本，并在你需要时安装它。它需要联网；互联网关闭时，会先询问你。在 macOS 上，应用菜单中的 <span class=\"ui\">Check for Updates…</span> 作用相同。参见 <a href=\"wn-4.1.2\">4.1.2 新功能</a>。",
   "423ff61ce3e7": "带有 Resume 横幅和一张圣经项目卡片的主页。标注指向 translationCore 标志、Resume、+ Add a project、Door43 账户菜单（Sign in、网络、Help and guides、App language、Report a problem、About）、一个书卷图块、Add a book、Share on Door43、Save or receive work by USB 和 Settings。",
   "014897cdfa2c": "Add a project 对话框，有五个带编号的选项：1 New Bible、2 New Open Bible Stories、3 Import a project、4 Open a project from Door43、5 Receive work from a file。",
-  "929feb059bd2": "打开的账户菜单：Sign in to Door43、Use the internet、Help and guides、App language、Report a problem 和 About translationCore。"
+  "15a882ed164e": "打开的账户菜单：Sign in to Door43、Use the internet、Help and guides、App language、Report a problem、About translationCore 和 Check for a new version of translationCore。"
 }

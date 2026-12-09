@@ -10,6 +10,7 @@
   "3a9b3349e4fd": "tC4 opens on Home with the heading <span class=\"ui\">Your projects</span>.",
   "2e96ed61ac72": "Click <span class=\"ui\">+ Add a project</span> to start your first project. See <a href=\"gs-home\">The Home screen</a>.",
   "e19852bfe40f": "The warnings in step 2 appear because the installers are not signed yet. They only appear the first time.",
+  "8fa7b4da8c5d": "From 4.1.2 on, translationCore can get a newer version for you: in the account menu, choose <span class=\"ui\">Check for a new version of translationCore</span>.",
   "7f04a0585c74": "<strong>Installing a newer build:</strong> install it over the one you have; you don't need to remove the old one first. Your projects and settings stay where they are.",
   "3ef92003c512": "On macOS, if translationCore 4 is already on the Mac, the installer lists the copies it found and asks <em>Replace it with this version? Your projects and settings stay where they are.</em> Click <strong>Replace</strong>. <strong>Cancel</strong> (or no answer for 5 minutes) installs nothing, and the installer then says the installation failed. If an older copy can't be removed, the installer names it so you can move it to the Trash. The tC4 4.0 beta (<em>translationCore4</em>) is a different app and stays.",
   "529ba5088d1e": "On Windows, Setup installs over the older build in the same folder and removes the older build's program files first.",
@@ -20,7 +21,7 @@
   "b8e3dc731fe9": "<strong>\"translationCore4 could not start … Bundled archive checksum mismatch\":</strong> the download is damaged. Click OK, download it again and start the new copy.",
   "faadeae3aad9": "<strong>You closed tC4 while it was preparing:</strong> start it again. It continues and cleans up.",
   "bd1b4e2eb7d4": "<strong>Linux prints a line about \"--no-sandbox\":</strong> that is normal for the zip.",
-  "a32130b650a8": "tC4 is still a pre-release. Keep a copy of important work elsewhere.",
+  "534dd26a3af9": "Keep a copy of important work elsewhere.",
   "5a9c75cfdf9a": "The small window Preparing translationCore4 on the first start: Getting resources ready for offline use. Preparing resources: 2 of 16.",
   "c30d8ba223b7": "Home the first time tC4 starts: the heading Your projects, the + Add a project button, and the message No projects yet. Select + Add a project to start."
 }

@@ -26,7 +26,8 @@
   "8649cf81da70": "<span class=\"ui\">Bahasa aplikasi</span> mengubah bahasa menu dan tombol. Lihat <a href=\"st-app-language\">Mengganti bahasa aplikasi</a>.",
   "ab23ad466187": "<span class=\"ui\">Laporkan masalah</span> membuka formulir yang mengirim pesan ke layanan bantuan unfoldingWord.",
   "e206d9b907e9": "<span class=\"ui\">Tentang translationCore</span> menampilkan versi, baris hak cipta dan merek dagang, lisensi, dan lisensi pihak ketiga.",
+  "4b61ac9e7e39": "<span class=\"ui\">Periksa versi baru translationCore</span> menanyakan kepada GitHub apakah versi yang lebih baru sudah siap, dan memasangnya jika Anda mau. Ini memerlukan internet, dan bertanya dahulu selama internet mati. Di macOS, <span class=\"ui\">Check for Updates…</span> di menu aplikasi melakukan hal yang sama. Lihat <a href=\"wn-4.1.2\">Yang baru di 4.1.2</a>.",
   "423ff61ce3e7": "Layar Beranda dengan spanduk Lanjutkan dan sebuah kartu proyek Alkitab. Label menunjuk ke logo translationCore, Lanjutkan, + Tambah proyek, menu akun Door43 (Masuk ke Door43, internet, Bantuan dan panduan, Bahasa aplikasi, Laporkan masalah, Tentang translationCore), sebuah ubin kitab, Tambah kitab, Bagikan di Door43, Simpan atau terima pekerjaan via USB, dan Pengaturan.",
   "014897cdfa2c": "Dialog Tambah proyek dengan lima pilihan bernomor: 1 Alkitab Baru, 2 Open Bible Stories Baru, 3 Impor proyek, 4 Buka proyek dari Door43, 5 Terima pekerjaan dari berkas.",
-  "929feb059bd2": "Menu akun dalam keadaan terbuka: Masuk ke Door43, Gunakan internet, Bantuan dan panduan, Bahasa aplikasi, Laporkan masalah, dan Tentang translationCore."
+  "15a882ed164e": "Menu akun dalam keadaan terbuka: Masuk ke Door43, Gunakan internet, Bantuan dan panduan, Bahasa aplikasi, Laporkan masalah, Tentang translationCore, dan Periksa versi baru translationCore."
 }

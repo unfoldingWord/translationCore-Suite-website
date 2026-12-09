@@ -10,6 +10,7 @@
   "3a9b3349e4fd": "tC4 s’ouvre sur l’accueil avec le titre <span class=\"ui\">Vos projets</span>.",
   "2e96ed61ac72": "Cliquez sur <span class=\"ui\">+ Ajouter un projet</span> pour commencer votre premier projet. Voir <a href=\"gs-home\">L’écran d’accueil</a>.",
   "e19852bfe40f": "Les avertissements de l’étape 2 apparaissent parce que les programmes d’installation ne sont pas encore signés. Ils n’apparaissent que la première fois.",
+  "8fa7b4da8c5d": "À partir de la 4.1.2, translationCore peut récupérer une version plus récente pour vous : dans le menu du compte, choisissez <span class=\"ui\">Vérifier s’il existe une nouvelle version de translationCore</span>.",
   "7f04a0585c74": "<strong>Installer une version plus récente :</strong> installez-la par-dessus celle que vous avez ; inutile de supprimer l’ancienne d’abord. Vos projets et vos paramètres restent où ils sont.",
   "3ef92003c512": "Sur macOS, si translationCore 4 est déjà sur le Mac, le programme d’installation liste les copies trouvées et demande <em>Replace it with this version? Your projects and settings stay where they are.</em> (« La remplacer par cette version ? Vos projets et vos paramètres restent où ils sont. »). Cliquez sur <strong>Replace</strong> (Remplacer). <strong>Cancel</strong> (Annuler), ou aucune réponse pendant 5 minutes, n’installe rien, et le programme d’installation indique alors que l’installation a échoué. Si une ancienne copie ne peut pas être supprimée, le programme d’installation la nomme pour que vous puissiez la mettre à la Corbeille. La bêta 4.0 de tC4 (<em>translationCore4</em>) est une autre application et reste en place.",
   "529ba5088d1e": "Sur Windows, le programme d’installation s’installe par-dessus l’ancienne version dans le même dossier et supprime d’abord les fichiers de programme de l’ancienne version.",
@@ -20,7 +21,7 @@
   "b8e3dc731fe9": "<strong>« translationCore4 could not start … Bundled archive checksum mismatch » :</strong> le téléchargement est endommagé. Cliquez sur OK, téléchargez-le de nouveau et lancez la nouvelle copie.",
   "faadeae3aad9": "<strong>Vous avez fermé tC4 pendant la préparation :</strong> relancez-le. Il reprend et fait le ménage.",
   "bd1b4e2eb7d4": "<strong>Linux affiche une ligne au sujet de « --no-sandbox » :</strong> c’est normal pour le zip.",
-  "a32130b650a8": "tC4 est encore une préversion. Gardez une copie de votre travail important ailleurs.",
+  "534dd26a3af9": "Gardez une copie de votre travail important ailleurs.",
   "5a9c75cfdf9a": "La petite fenêtre Préparation de translationCore4 au premier lancement : Préparation des ressources pour une utilisation hors ligne. Préparation des ressources : 2 sur 16.",
   "c30d8ba223b7": "L’accueil au premier lancement de tC4 : le titre Vos projets, le bouton + Ajouter un projet, et le message Aucun projet pour l’instant. Sélectionnez + Ajouter un projet pour commencer."
 }
