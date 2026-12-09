@@ -26,6 +26,7 @@
   "8649cf81da70": "<span class=\"ui\">App language</span> changes the language of the menus and buttons. See <a href=\"st-app-language\">Change the app language</a>.",
   "ab23ad466187": "<span class=\"ui\">Report a problem</span> opens a form that sends a message to the unfoldingWord help desk.",
   "e206d9b907e9": "<span class=\"ui\">About translationCore</span> shows the version, the copyright and trademark line, the license and the third-party licenses.",
+  "4b61ac9e7e39": "<span class=\"ui\">Check for a new version of translationCore</span> asks GitHub whether a newer version is ready, and installs it if you want it. It needs the internet, and asks first while the internet is off. On macOS, <span class=\"ui\">Check for Updates…</span> in the app menu does the same. See <a href=\"wn-4.1.2\">What&#x27;s new in 4.1.2</a>.",
   "423ff61ce3e7": "The Home screen with a Resume banner and a Bible project card. Labels point to the translationCore logo, Resume, + Add a project, the Door43 account menu (Sign in, internet, Help and guides, App language, Report a problem, About), a book tile, Add a book, Share on Door43, Save or receive work by USB, and Settings.",
   "014897cdfa2c": "The Add a project dialog with five numbered choices: 1 New Bible, 2 New Open Bible Stories, 3 Import a project, 4 Open a project from Door43, 5 Receive work from a file.",
   "929feb059bd2": "The account menu, open: Sign in to Door43, Use the internet, Help and guides, App language, Report a problem and About translationCore."

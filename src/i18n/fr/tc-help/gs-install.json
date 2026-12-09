@@ -20,7 +20,7 @@
   "b8e3dc731fe9": "<strong>« translationCore4 could not start … Bundled archive checksum mismatch » :</strong> le téléchargement est endommagé. Cliquez sur OK, téléchargez-le de nouveau et lancez la nouvelle copie.",
   "faadeae3aad9": "<strong>Vous avez fermé tC4 pendant la préparation :</strong> relancez-le. Il reprend et fait le ménage.",
   "bd1b4e2eb7d4": "<strong>Linux affiche une ligne au sujet de « --no-sandbox » :</strong> c’est normal pour le zip.",
-  "a32130b650a8": "tC4 est encore une préversion. Gardez une copie de votre travail important ailleurs.",
   "5a9c75cfdf9a": "La petite fenêtre Préparation de translationCore4 au premier lancement : Préparation des ressources pour une utilisation hors ligne. Préparation des ressources : 2 sur 16.",
-  "c30d8ba223b7": "L’accueil au premier lancement de tC4 : le titre Vos projets, le bouton + Ajouter un projet, et le message Aucun projet pour l’instant. Sélectionnez + Ajouter un projet pour commencer."
+  "c30d8ba223b7": "L’accueil au premier lancement de tC4 : le titre Vos projets, le bouton + Ajouter un projet, et le message Aucun projet pour l’instant. Sélectionnez + Ajouter un projet pour commencer.",
+  "534dd26a3af9": "Gardez une copie de votre travail important ailleurs."
 }

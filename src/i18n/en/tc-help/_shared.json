@@ -226,6 +226,7 @@
   "83ad8510bbd3": "Linux",
   "ca9067112625": "<a href=\"/tc-help/\">Help</a> › <a href=\"section-translate\">Translate</a>",
   "98f37f338e45": "Pick a chapter in the book list on the left.",
+  "0642a35c0dfe": "When that source marks no sections in a chapter, and your translation marks none either, the English ULT's sections are used, if the English ULT is installed and your project uses the same versification.",
   "a05dbcf56db7": "<a href=\"/tc-help/\">Help</a> › <a href=\"section-troubleshooting\">Troubleshooting and known limits</a>",
   "c6d0dbf01374": "<a href=\"/tc-help/\">Help</a> › <a href=\"section-understand\">Understand</a>",
   "e88ef3345136": "Close the article with ✕.",
