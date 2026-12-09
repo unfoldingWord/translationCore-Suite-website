@@ -10,6 +10,7 @@
   "3a9b3349e4fd": "tC4 会打开主页，标题为 <span class=\"ui\">Your projects</span>。",
   "2e96ed61ac72": "点击 <span class=\"ui\">+ Add a project</span>，开始你的第一个项目。请参阅<a href=\"gs-home\">主页</a>。",
   "e19852bfe40f": "第 2 步中的警告是因为安装程序还没有签名。这些警告只在第一次出现。",
+  "8fa7b4da8c5d": "从 4.1.2 起，translationCore 可以为你获取更新的版本：在账户菜单中选择 <span class=\"ui\">Check for a new version of translationCore</span>。",
   "7f04a0585c74": "<strong>安装更新的版本：</strong>直接覆盖安装即可，不需要先卸载旧版本。你的项目和设置都会保留在原处。",
   "3ef92003c512": "在 macOS 上，如果 Mac 中已经有 translationCore 4，安装程序会列出它找到的副本，并询问 <em>Replace it with this version? Your projects and settings stay where they are.</em>（要用此版本替换吗？你的项目和设置会保留在原处。）请点击 <strong>Replace</strong>。点击 <strong>Cancel</strong>（或 5 分钟内没有回应）则不会安装任何内容，安装程序随后会提示安装失败。如果某个旧副本无法移除，安装程序会显示它的名称，方便你把它移到废纸篓。tC4 4.0 测试版（<em>translationCore4</em>）是另一个应用，会保留下来。",
   "529ba5088d1e": "在 Windows 上，安装程序会在同一个文件夹中覆盖旧版本，并先移除旧版本的程序文件。",
@@ -20,7 +21,7 @@
   "b8e3dc731fe9": "<strong>“translationCore4 could not start … Bundled archive checksum mismatch”：</strong>下载的文件已损坏。请点击 OK，重新下载，然后启动新的副本。",
   "faadeae3aad9": "<strong>你在准备过程中关闭了 tC4：</strong>请重新启动。它会继续准备并完成清理。",
   "bd1b4e2eb7d4": "<strong>Linux 输出一行关于“--no-sandbox”的信息：</strong>对 zip 版本来说这是正常的。",
+  "534dd26a3af9": "请把重要的工作另外保存一份副本。",
   "5a9c75cfdf9a": "首次启动时的小窗口 Preparing translationCore4：Getting resources ready for offline use. Preparing resources: 2 of 16.（正在准备离线使用的资源。正在准备资源：第 2 个，共 16 个。）",
-  "c30d8ba223b7": "tC4 首次启动时的主页：标题 Your projects、+ Add a project 按钮，以及提示信息 No projects yet. Select + Add a project to start.（还没有项目。选择 + Add a project 开始。）",
-  "534dd26a3af9": "请把重要的工作另外保存一份副本。"
+  "c30d8ba223b7": "tC4 首次启动时的主页：标题 Your projects、+ Add a project 按钮，以及提示信息 No projects yet. Select + Add a project to start.（还没有项目。选择 + Add a project 开始。）"
 }

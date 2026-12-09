@@ -26,7 +26,8 @@
   "8649cf81da70": "<span class=\"ui\">App language</span> က မီနူးများနှင့် ခလုတ်များ၏ ဘာသာစကားကို ပြောင်းသည်။ <a href=\"st-app-language\">အက်ပ် ဘာသာစကား ပြောင်းခြင်း</a> ကို ကြည့်ပါ။",
   "ab23ad466187": "<span class=\"ui\">Report a problem</span> က unfoldingWord အကူအညီဌာနသို့ စာတို ပို့ပေးသည့် ဖောင်ကို ဖွင့်သည်။",
   "e206d9b907e9": "<span class=\"ui\">About translationCore</span> က ဗားရှင်း၊ မူပိုင်ခွင့်နှင့် ကုန်အမှတ်တံဆိပ် စာကြောင်း၊ လိုင်စင်နှင့် ပြင်ပအဖွဲ့ လိုင်စင်များကို ပြသည်။",
+  "4b61ac9e7e39": "<span class=\"ui\">Check for a new version of translationCore</span> က နောက်ထပ်ဗားရှင်း အသင့်ရှိမရှိ GitHub ကို မေးပြီး သင်လိုလျှင် ထည့်သွင်းပေးသည်။ အင်တာနက် လိုအပ်ပြီး အင်တာနက်ပိတ်ထားစဉ် အရင် မေးသည်။ macOS တွင် အက်ပ်မီနူးရှိ <span class=\"ui\">Check for Updates…</span> သည်လည်း ထိုအတိုင်း လုပ်ဆောင်သည်။ <a href=\"wn-4.1.2\">4.1.2 တွင် အသစ်ပါဝင်သည့်အရာများ</a> ကို ကြည့်ပါ။",
   "423ff61ce3e7": "Resume ဘန်နာနှင့် ကျမ်းစာ ပရောဂျက်ကတ်ပါသော ပင်မမျက်နှာပြင်။ အညွှန်းများက translationCore လိုဂို၊ Resume၊ + Add a project၊ Door43 အကောင့်မီနူး (Sign in၊ အင်တာနက်၊ Help and guides၊ App language၊ Report a problem၊ About)၊ ကျမ်းကွက်၊ Add a book၊ Share on Door43၊ Save or receive work by USB နှင့် Settings ကို ညွှန်ပြသည်။",
   "014897cdfa2c": "နံပါတ်တပ်ထားသော ရွေးချယ်စရာ ငါးခုပါသည့် Add a project dialog- 1 New Bible၊ 2 New Open Bible Stories၊ 3 Import a project၊ 4 Open a project from Door43၊ 5 Receive work from a file။",
-  "929feb059bd2": "ပွင့်နေသော အကောင့်မီနူး- Sign in to Door43၊ Use the internet၊ Help and guides၊ App language၊ Report a problem နှင့် About translationCore။"
+  "15a882ed164e": "ပွင့်နေသော အကောင့်မီနူး- Sign in to Door43၊ Use the internet၊ Help and guides၊ App language၊ Report a problem၊ About translationCore နှင့် Check for a new version of translationCore။"
 }

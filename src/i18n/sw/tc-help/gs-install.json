@@ -10,6 +10,7 @@
   "3a9b3349e4fd": "tC4 inafunguka kwenye Home ikiwa na kichwa <span class=\"ui\">Your projects</span>.",
   "2e96ed61ac72": "Bofya <span class=\"ui\">+ Add a project</span> ili uanzishe mradi wako wa kwanza. Tazama <a href=\"gs-home\">Skrini ya Home</a>.",
   "e19852bfe40f": "Maonyo katika hatua ya 2 yanaonekana kwa sababu visakinishi bado havijasainiwa. Yanaonekana mara ya kwanza tu.",
+  "8fa7b4da8c5d": "Kuanzia 4.1.2, translationCore inaweza kukupatia toleo jipya: kwenye menyu ya akaunti, chagua <span class=\"ui\">Check for a new version of translationCore</span>.",
   "7f04a0585c74": "<strong>Kusakinisha toleo jipya zaidi:</strong> lisakinishe juu ya lile ulilo nalo; huhitaji kuondoa la zamani kwanza. Miradi yako na mipangilio yako inabaki mahali ilipo.",
   "3ef92003c512": "Kwenye macOS, ikiwa translationCore 4 tayari iko kwenye Mac, kisakinishi kinaorodhesha nakala kilizozipata na kuuliza <em>Replace it with this version? Your projects and settings stay where they are.</em> Bofya <strong>Replace</strong>. <strong>Cancel</strong> (au kutojibu kwa dakika 5) hakusakinishi chochote, na kisha kisakinishi kinasema usakinishaji umeshindikana. Ikiwa nakala ya zamani haiwezi kuondolewa, kisakinishi kinaitaja ili uweze kuihamishia kwenye Trash. Beta ya tC4 4.0 (<em>translationCore4</em>) ni programu tofauti na inabaki.",
   "529ba5088d1e": "Kwenye Windows, Setup inasakinisha juu ya toleo la zamani katika folda ile ile na kuondoa kwanza faili za programu za toleo la zamani.",
@@ -20,7 +21,7 @@
   "b8e3dc731fe9": "<strong>\"translationCore4 could not start … Bundled archive checksum mismatch\":</strong> upakuaji umeharibika. Bofya OK, ipakue tena na uanzishe nakala mpya.",
   "faadeae3aad9": "<strong>Ulifunga tC4 wakati ilikuwa ikijiandaa:</strong> ianzishe tena. Inaendelea na kusafisha.",
   "bd1b4e2eb7d4": "<strong>Linux inaandika mstari kuhusu \"--no-sandbox\":</strong> hilo ni kawaida kwa zip.",
+  "534dd26a3af9": "Weka nakala ya kazi muhimu mahali pengine.",
   "5a9c75cfdf9a": "Dirisha dogo la Preparing translationCore4 wakati wa kuanza kwa mara ya kwanza: Getting resources ready for offline use. Preparing resources: 2 of 16.",
-  "c30d8ba223b7": "Home mara ya kwanza tC4 inapoanza: kichwa Your projects, kitufe cha + Add a project, na ujumbe No projects yet. Select + Add a project to start.",
-  "534dd26a3af9": "Weka nakala ya kazi muhimu mahali pengine."
+  "c30d8ba223b7": "Home mara ya kwanza tC4 inapoanza: kichwa Your projects, kitufe cha + Add a project, na ujumbe No projects yet. Select + Add a project to start."
 }

@@ -10,6 +10,7 @@
   "3a9b3349e4fd": "tC4 terbuka di Beranda dengan judul <span class=\"ui\">Proyek Anda</span>.",
   "2e96ed61ac72": "Klik <span class=\"ui\">+ Tambah proyek</span> untuk memulai proyek pertama Anda. Lihat <a href=\"gs-home\">Layar Beranda</a>.",
   "e19852bfe40f": "Peringatan pada langkah 2 muncul karena penginstalnya belum ditandatangani. Peringatan itu hanya muncul pada kali pertama.",
+  "8fa7b4da8c5d": "Mulai 4.1.2, translationCore dapat mengambilkan versi yang lebih baru untuk Anda: di menu akun, pilih <span class=\"ui\">Periksa versi baru translationCore</span>.",
   "7f04a0585c74": "<strong>Memasang versi yang lebih baru:</strong> pasang langsung di atas versi yang Anda miliki; Anda tidak perlu menghapus versi lama terlebih dahulu. Proyek dan pengaturan Anda tetap di tempatnya.",
   "3ef92003c512": "Di macOS, jika translationCore 4 sudah ada di Mac, penginstal menampilkan salinan yang ditemukannya dan bertanya <em>Replace it with this version? Your projects and settings stay where they are.</em> (Ganti dengan versi ini? Proyek dan pengaturan Anda tetap di tempatnya.) Klik <strong>Replace</strong>. <strong>Cancel</strong> (atau tidak menjawab selama 5 menit) tidak memasang apa pun, lalu penginstal menyatakan bahwa pemasangan gagal. Jika salinan lama tidak dapat dihapus, penginstal menyebutkan namanya agar Anda dapat memindahkannya ke Tong Sampah. tC4 4.0 beta (<em>translationCore4</em>) adalah aplikasi lain dan tetap ada.",
   "529ba5088d1e": "Di Windows, Setup memasang versi baru di atas versi lama di folder yang sama dan terlebih dahulu menghapus file program versi lama.",
@@ -20,7 +21,7 @@
   "b8e3dc731fe9": "<strong>\"translationCore4 could not start … Bundled archive checksum mismatch\":</strong> unduhannya rusak. Klik OK, unduh lagi, lalu jalankan salinan yang baru.",
   "faadeae3aad9": "<strong>Anda menutup tC4 saat sedang menyiapkan:</strong> jalankan lagi. Aplikasi akan melanjutkan dan merapikan semuanya.",
   "bd1b4e2eb7d4": "<strong>Linux menampilkan baris tentang \"--no-sandbox\":</strong> itu normal untuk versi zip.",
+  "534dd26a3af9": "Simpan salinan pekerjaan penting di tempat lain.",
   "5a9c75cfdf9a": "Jendela kecil Menyiapkan translationCore4 saat pertama kali dijalankan: Menyiapkan sumber daya untuk penggunaan offline. Menyiapkan sumber daya: 2 dari 16.",
-  "c30d8ba223b7": "Beranda saat tC4 pertama kali dijalankan: judul Proyek Anda, tombol + Tambah proyek, dan pesan Belum ada proyek. Pilih + Tambah proyek untuk memulai.",
-  "534dd26a3af9": "Simpan salinan pekerjaan penting di tempat lain."
+  "c30d8ba223b7": "Beranda saat tC4 pertama kali dijalankan: judul Proyek Anda, tombol + Tambah proyek, dan pesan Belum ada proyek. Pilih + Tambah proyek untuk memulai."
 }

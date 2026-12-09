@@ -26,7 +26,8 @@
   "8649cf81da70": "<span class=\"ui\">App language</span> مینو اور بٹنوں کی زبان بدلتا ہے۔ دیکھیں <a href=\"st-app-language\">ایپ کی زبان بدلیں</a>۔",
   "ab23ad466187": "<span class=\"ui\">Report a problem</span> ایک فارم کھولتا ہے جو unfoldingWord کے ہیلپ ڈیسک کو پیغام بھیجتا ہے۔",
   "e206d9b907e9": "<span class=\"ui\">About translationCore</span> ورژن، کاپی رائٹ اور ٹریڈ مارک کی سطر، لائسنس اور تیسرے فریق کے لائسنس دکھاتا ہے۔",
+  "4b61ac9e7e39": "<span class=\"ui\">Check for a new version of translationCore</span> GitHub سے پوچھتا ہے کہ کیا نیا ورژن تیار ہے، اور آپ چاہیں تو اسے انسٹال کرتا ہے۔ اس کے لیے انٹرنیٹ چاہیے، اور انٹرنیٹ آف ہو تو یہ پہلے پوچھتا ہے۔ macOS پر ایپ مینو میں <span class=\"ui\">Check for Updates…</span> یہی کام کرتا ہے۔ دیکھیں <a href=\"wn-4.1.2\">4.1.2 میں نیا کیا ہے</a>۔",
   "423ff61ce3e7": "ہوم اسکرین جس میں Resume بینر اور ایک بائبل پروجیکٹ کارڈ ہے۔ نشانات ان چیزوں کی طرف اشارہ کرتے ہیں: translationCore لوگو، Resume، + Add a project، Door43 اکاؤنٹ کا مینو (Sign in، انٹرنیٹ، Help and guides، App language، Report a problem، About)، کتاب کا ٹائل، Add a book، Share on Door43، Save or receive work by USB اور Settings۔",
   "014897cdfa2c": "Add a project ڈائیلاگ جس میں پانچ نمبر والے انتخاب ہیں: 1 New Bible، 2 New Open Bible Stories، 3 Import a project، 4 Open a project from Door43، 5 Receive work from a file۔",
-  "929feb059bd2": "اکاؤنٹ کا مینو کھلا ہوا: Sign in to Door43، Use the internet، Help and guides، App language، Report a problem اور About translationCore۔"
+  "15a882ed164e": "اکاؤنٹ کا مینو کھلا ہوا: Sign in to Door43، Use the internet، Help and guides، App language، Report a problem، About translationCore اور Check for a new version of translationCore۔"
 }

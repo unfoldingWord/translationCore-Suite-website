@@ -226,6 +226,7 @@
   "83ad8510bbd3": "Linux",
   "ca9067112625": "<a href=\"/tc-help/\">帮助</a> › <a href=\"section-translate\">翻译</a>",
   "98f37f338e45": "在左侧的书卷列表中选择一章。",
+  "0642a35c0dfe": "当该源文本在某一章中没有标出分段，而你的翻译也没有标出分段时，会使用英文 ULT 的分段，前提是已安装英文 ULT，且你的项目使用相同的经节编排体系。",
   "a05dbcf56db7": "<a href=\"/tc-help/\">帮助</a> › <a href=\"section-troubleshooting\">故障排除与已知限制</a>",
   "c6d0dbf01374": "<a href=\"/tc-help/\">帮助</a> › <a href=\"section-understand\">理解</a>",
   "e88ef3345136": "点击 ✕ 关闭文章。",
