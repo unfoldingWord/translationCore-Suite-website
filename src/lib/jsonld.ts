@@ -48,7 +48,7 @@ export const RELEASES_FEED_URL = 'https://github.com/unfoldingWord/translationCo
 // at the newest GitHub release, so for the buttons this is only the fallback
 // (no JS, or the GitHub API unreachable). Bump it now and then so the fallback
 // and what search engines see stay close to current.
-export const DESKTOP_VERSION = '4.1.0-preview2';
+export const DESKTOP_VERSION = '4.1.2';
 const DESKTOP_RELEASE = `https://github.com/unfoldingWord/translationCore4/releases/download/v${DESKTOP_VERSION}`;
 export const DESKTOP_DOWNLOAD = {
   windows: `${DESKTOP_RELEASE}/translationCore4-${DESKTOP_VERSION}-windows-x64.exe`,
